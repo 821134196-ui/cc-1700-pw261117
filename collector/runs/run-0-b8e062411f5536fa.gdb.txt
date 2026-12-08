@@ -1,0 +1,12 @@
+Breakpoint 1 at 0x4018c0
+warning: Error disabling address space randomization: Operation not permitted
+CP seq=1 id=1 shared=395 idx=0 slot=0 has=0 value=0
+VALS 255 992 395 705 233 383 687 802 605
+CP seq=2 id=1 shared=395 idx=1 slot=1 has=0 value=0
+VALS 255 992 395 705 233 383 687 802 605
+CP seq=3 id=2 shared=395 idx=1 slot=0 has=1 value=992
+VALS 255 992 395 705 233 383 687 802 605
+CP seq=4 id=3 shared=395 idx=0 slot=1 has=1 value=255
+VALS 255 992 395 705 233 383 687 802 605
+both finished
+[Inferior 1 (process 771) exited normally]

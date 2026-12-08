@@ -1,0 +1,10 @@
+set pagination off
+set confirm off
+set breakpoint pending on
+break *0x4018c0
+commands
+silent
+printf "CHECKPOINT id=%d shared=%d idx=%d slot=%d has=%d value=%d\n", *(int*)0x4a5b24, *(int*)0x4a5b28, *(int*)0x4a5b2c, *(int*)0x4a5b30, *(int*)0x4a5b34, *(int*)0x4a5b38
+continue
+end
+run

@@ -1,0 +1,57 @@
+=== SESSION START tty=/dev/pts/0 sid=  681 shell=681
+RUN 1-681-d41a13d01bc8
+session tty=/dev/pts/0 sid=681 shell_pid=681 collector_pid=684
+argv=1 utc=2026-12-08T14:22:50Z
+shared=777 (values[2], constant for both paths)
+start_order=0,1 (checkpoint records op=1)
+completion_order=1,0 (records op=2,3)
+path0 value=488 slot=1 completed_at_record=3 order_pos=2
+path1 value=495 slot=0 completed_at_record=2 order_pos=1
+rows=2 duplicate_values=no
+raw_sha256=d41a13d01bc85ac9f163dfab2d8b4f06f0e1e60478926cc057c542da354fbe4d size=536
+RESULT OK
+RUN 3-681-29eab3cdea90
+session tty=/dev/pts/0 sid=681 shell_pid=681 collector_pid=702
+argv=3 utc=2026-12-08T14:22:50Z
+shared=834 (values[2], constant for both paths)
+start_order=0,1 (checkpoint records op=1)
+completion_order=0,1 (records op=2,3)
+path0 value=781 slot=0 completed_at_record=2 order_pos=1
+path1 value=203 slot=1 completed_at_record=3 order_pos=2
+rows=2 duplicate_values=no
+raw_sha256=29eab3cdea900cbee7ccd1a9c30d7e4453fc0fce6452f9d5067d57695fe53acf size=536
+RESULT OK
+RUN 1-681-41908ab8f588
+session tty=/dev/pts/0 sid=681 shell_pid=681 collector_pid=720
+argv=1 utc=2026-12-08T14:22:50Z
+shared=513 (values[2], constant for both paths)
+start_order=0,1 (checkpoint records op=1)
+completion_order=1,0 (records op=2,3)
+path0 value=700 slot=1 completed_at_record=3 order_pos=2
+path1 value=693 slot=0 completed_at_record=2 order_pos=1
+rows=2 duplicate_values=no
+raw_sha256=41908ab8f5881b7664463864721fb518c9de85c4d55fd13f198739b01979d01a size=536
+RESULT OK
+RUN 2-681-c3e9cfbfc138
+session tty=/dev/pts/0 sid=681 shell_pid=681 collector_pid=738
+argv=2 utc=2026-12-08T14:22:51Z
+shared=382 (values[2], constant for both paths)
+start_order=0,1 (checkpoint records op=1)
+completion_order=1,0 (records op=2,3)
+path0 value=855 slot=1 completed_at_record=3 order_pos=2
+path1 value=855 slot=0 completed_at_record=2 order_pos=1
+rows=2 duplicate_values=yes (kept as two separate rows)
+raw_sha256=c3e9cfbfc1384664b29352973334c27b13bce63608783bbf8e4735c4c3a4304a size=536
+RESULT OK
+RUN 0-681-b8e062411f55
+session tty=/dev/pts/0 sid=681 shell_pid=681 collector_pid=756
+argv=0 utc=2026-12-08T14:22:51Z
+shared=395 (values[2], constant for both paths)
+start_order=0,1 (checkpoint records op=1)
+completion_order=1,0 (records op=2,3)
+path0 value=255 slot=1 completed_at_record=3 order_pos=2
+path1 value=992 slot=0 completed_at_record=2 order_pos=1
+rows=2 duplicate_values=no
+raw_sha256=b8e062411f5536fa00fadd81fca67e4a1ca3b0d662a4c8174aa4a6772275bb28 size=536
+RESULT OK
+=== SESSION END tty=/dev/pts/0 sid=  681 shell=681
